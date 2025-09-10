@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #a2dff7;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #gameArea {
+    position: relative;
+    margin: 20px auto;
+    width: 400px;
+    height: 500px;
+    background-color: #0e5c75;
+    overflow: hidden;
+    border: 3px solid #fff;
+    border-radius: 10px;
+  }
+  
+  #player {
+    position: absolute;
+    bottom: 10px;
+    left: 180px;
+    font-size: 30px;
+  }
+  
+  .lixo, .concha {
+    position: absolute;
+    top: 0;
+    font-size: 28px;
+  }
+  
+  #scoreContainer {
+    margin-top: 15px;
+  }
+  
+  #score, #highScore {
+    font-size: 22px;
+    color: #ffffff; /* Mais visível no fundo azul escuro */
+    text-shadow: 1px 1px 2px #000;
+  }
+  
+  #recordMessage {
+    display: none;
+    font-size: 24px;
+    color: #ffd700;
+    font-weight: bold;
+    margin-top: 10px;
+    animation: fade 2s ease-in-out;
+  }
+  
+  @keyframes fade {
+    0% { opacity: 0; }
+    25% { opacity: 1; }
+    75% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  
